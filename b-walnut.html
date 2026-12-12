@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Campbell's Loft · Walnut</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+body{-webkit-font-smoothing:antialiased}
+.switch{position:fixed;z-index:99;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:4px;background:rgba(15,13,11,.88);padding:6px;border-radius:99px;font:500 13px system-ui;white-space:nowrap;box-shadow:0 8px 30px rgba(0,0,0,.3)}
+.switch a{color:#fff;padding:8px 12px;border-radius:99px}@media(max-width:860px){.switch{max-width:95vw;overflow-x:auto}}.switch a.on{background:#fff;color:#111}
+.shot .switch{display:none}
+
+:root{--bg:#17100c;--wood:#241812;--cream:#f0e6d4;--mute:#a8957e;--brass:#c9a161;--line:rgba(201,161,97,.26);--pink:#e4308f}
+body{background:var(--bg);color:var(--cream);font:300 15px/1.7 "Jost",sans-serif}
+h1,h2,h3,.logo{font-family:"Cormorant Garamond",serif;font-weight:400}
+.up{font-size:11px;letter-spacing:.32em;text-transform:uppercase;font-weight:400}
+header{position:absolute;inset:0 0 auto;z-index:2;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:30px 56px;border-bottom:1px solid var(--line)}
+header nav{display:flex;gap:40px}header .r{justify-self:end;display:flex;gap:34px}
+.logo{font-size:27px;letter-spacing:.2em;text-transform:uppercase;text-align:center}
+.hero{min-height:1000px;padding-bottom:70px;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:150px;background:radial-gradient(ellipse 55% 40% at 50% 62%,#5a3a24 0%,#2b1b12 50%,var(--bg) 100%);overflow:hidden}
+.hero .up{color:var(--brass)}
+h1{font-size:clamp(52px,6.6vw,100px);line-height:1;margin:20px 0 0;font-weight:300}
+h1 em{color:var(--brass)}
+.floor{perspective:1400px;margin:20px 0 44px;height:470px;display:flex;justify-content:center;align-items:center;width:100%}
+.floor img{width:min(660px,92vw);flex:none;transform:rotateX(56deg);filter:drop-shadow(0 50px 28px rgba(0,0,0,.65))}
+.ghost{position:relative;z-index:1;border:1px solid var(--brass);padding:15px 38px;color:var(--cream);display:inline-block}
+.ghost:hover{background:var(--brass);color:var(--bg)}
+section.s{padding:120px 56px}
+.head{text-align:center;margin-bottom:64px}.head .up{color:var(--brass)}
+h2{font-size:clamp(40px,4.6vw,66px);font-weight:300;line-height:1.08;margin-top:10px}
+.lots{display:grid;grid-template-columns:repeat(3,1fr);gap:72px 32px;max-width:1240px;margin:0 auto}
+.lot{text-align:center;display:block}
+.plinth{aspect-ratio:4/5;background:radial-gradient(ellipse at 50% 30%,#4a3122,var(--wood) 70%);display:flex;align-items:center;justify-content:center;padding:12%;border:1px solid var(--line)}
+.plinth img{max-height:100%;box-shadow:0 30px 40px -10px rgba(0,0,0,.75);transition:transform .6s}
+.plinth img.rd{box-shadow:none;filter:drop-shadow(0 28px 22px rgba(0,0,0,.65))}
+.lot:hover img{transform:scale(1.03)}
+.lot h3{font-size:30px;margin-top:20px;line-height:1.2}.lot p{color:var(--mute);font-size:13px}.lot span{display:block;color:var(--brass);margin-top:6px;letter-spacing:.08em}
+.story{display:grid;grid-template-columns:1.3fr 1fr;background:var(--cream);color:#241812}
+.story>img{width:100%;height:680px;object-fit:cover}
+.story div{padding:0 80px;align-self:center}.story .up{color:#8a6a35}.story p{margin:24px 0 34px;font-size:17px;max-width:420px}
+.story .ghost{color:#241812;border-color:#241812}
+.index{max-width:1100px;margin:0 auto}
+.index a{display:grid;grid-template-columns:70px 1fr auto;align-items:center;border-top:1px solid var(--line);padding:26px 0}
+.index a:last-child{border-bottom:1px solid var(--line)}
+.index b{font:400 clamp(34px,4vw,54px) "Cormorant Garamond",serif}.index i{font-style:normal;color:var(--brass)}
+.index a:hover b{color:var(--brass);font-style:italic}
+footer{text-align:center;padding:90px 24px 120px;border-top:1px solid var(--line)}
+footer .logo{font-size:36px;margin-bottom:12px}footer p{color:var(--mute)}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--pink);margin-right:10px;vertical-align:1px}
+@media(max-width:860px){header{grid-template-columns:1fr;padding:20px;justify-items:center}header nav,header .r{display:none}.hero{min-height:760px;padding:110px 16px 50px}.floor{height:340px}section.s{padding:70px 16px}.lots{grid-template-columns:1fr 1fr;gap:40px 12px}.story{grid-template-columns:1fr}.story>img{height:360px}.story div{padding:50px 24px}}
+</style></head><body><header><nav class="up"><a>Rugs</a><a>Furniture</a><a>Lighting</a></nav><a class="logo">Campbell’s Loft</a><div class="r up"><a>Search</a><a>Cart (0)</a></div></header>
+<div class="hero"><span class="up"><i class="dot"></i>Vintage · Mid-century · One of a kind</span><h1>Rare pieces for<br><em>remarkable</em> rooms</h1>
+<div class="floor"><img src="img/target.png" alt="Corona round rug"></div><a class="ghost up">Enter the collection</a></div>
+<section class="s"><div class="head"><span class="up">The rug room</span><h2>Selected works, 1960 – 1979</h2></div><div class="lots">
+<a class="lot" href="#"><div class="plinth"><img class="" src="img/sunset.jpg" alt="Sunset rug"></div><h3>Sunset</h3><p>Scandinavian rya · 69 × 47 in</p><span>$3,983</span></a><a class="lot" href="#"><div class="plinth"><img class="" src="img/eclipse.jpg" alt="Eclipse rug"></div><h3>Eclipse</h3><p>Op Art · 69 × 64 in</p><span>$5,670</span></a><a class="lot" href="#"><div class="plinth"><img class="rd" src="img/tiger.png" alt="Sleeping Tigers rug"></div><h3>Sleeping Tigers</h3><p>Shag · 8 ft 2 in round</p><span>$4,320</span></a><a class="lot" href="#"><div class="plinth"><img class="" src="img/ember.jpg" alt="Ember rug"></div><h3>Ember</h3><p>1970s rya · 43 × 28 in</p><span>$2,430</span></a><a class="lot" href="#"><div class="plinth"><img class="" src="img/starburst.jpg" alt="Blue Nova rug"></div><h3>Blue Nova</h3><p>Shag · 5 ft 7 × 5 ft 3 in</p><span>$5,265</span></a><a class="lot" href="#"><div class="plinth"><img class="rd" src="img/prism.png" alt="Prism rug"></div><h3>Prism</h3><p>Op Art · 66 in round</p><span>$3,308</span></a></div>
+<div style="text-align:center;margin-top:70px"><a class="ghost up">View all rugs</a></div></section>
+<section class="s" style="padding-top:0"><div class="head"><span class="up">The lamp room</span><h2>Space Age lighting</h2></div><div class="lots"><a class="lot" href="#"><div class="plinth"><img src="img/real/l-mushroom-purple.jpg" style="max-height:100%" alt="Mushroom Lamp"></div><h3>Mushroom Lamp</h3><p>Purple acrylic dome</p><span>Price on request</span></a><a class="lot" href="#"><div class="plinth"><img src="img/real/l-globe.jpg" style="max-height:100%" alt="Globe Panel Lamp"></div><h3>Globe Panel Lamp</h3><p>White sphere, black wings</p><span>Price on request</span></a><a class="lot" href="#"><div class="plinth"><img src="img/real/l-chandelier.jpg" style="max-height:100%" alt="Chandelier"></div><h3>Chandelier</h3><p>Chrome and crackle glass</p><span>Price on request</span></a></div></section>
+<div class="story"><img src="photos/808_incablu_423_e34da7d473.jpg" alt="Close view of a blue and green rya rug"><div><span class="up">Up close</span><h2>The depth of a real rya</h2><p>Long hand-set wool, colour layered into colour. This blue and green Scandinavian piece measures 98 × 66 inches.</p><a class="ghost up">See this rug · $8,438</a></div></div>
+<section class="s"><div class="head"><span class="up">Departments</span><h2>Explore the loft</h2></div><div class="index"><a><span class="up">01</span><b>Rugs</b><i class="up">Browse</i></a><a><span class="up">02</span><b>Furniture</b><i class="up">Browse</i></a><a><span class="up">03</span><b>Lighting</b><i class="up">Browse</i></a><a><span class="up">04</span><b>Vintage Dresses</b><i class="up">Browse</i></a></div></section>
+<footer><div class="logo">Campbell’s Loft</div><p>Vintage rugs, furniture and lighting.</p></footer><nav class="switch"><a href="a-gallery.html" class="">1 · Gallery</a><a href="b-walnut.html" class="on">2 · Walnut</a><a href="d-living.html" class="">4 · Living Room</a><a href="e-catalogue.html" class="">5 · Catalogue</a><a href="f-evening.html" class="">6 · Evening</a></nav>
+<script>if(location.hash=='#shot')document.body.classList.add('shot')</script></body></html>

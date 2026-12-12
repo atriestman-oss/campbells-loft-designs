@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Campbell's Loft · Catalogue</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+body{-webkit-font-smoothing:antialiased}
+.switch{position:fixed;z-index:99;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:4px;background:rgba(15,13,11,.88);padding:6px;border-radius:99px;font:500 13px system-ui;white-space:nowrap;box-shadow:0 8px 30px rgba(0,0,0,.3)}
+.switch a{color:#fff;padding:8px 12px;border-radius:99px}@media(max-width:860px){.switch{max-width:95vw;overflow-x:auto}}.switch a.on{background:#fff;color:#111}
+.shot .switch{display:none}
+
+:root{--bg:#f1efe9;--ink:#121110;--red:#d63a1f;--mute:#6e6a63;--sun:#f5cf2f}
+body{background:var(--bg);color:var(--ink);font:400 14px/1.55 "Inter Tight",sans-serif}
+header{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--ink)}
+header>*{padding:18px 24px;border-right:1px solid var(--ink);font-weight:600}header>*:last-child{border:0;text-align:right}
+header nav{grid-column:span 2;display:flex;gap:30px}
+.mast{padding:26px 20px 0;border-bottom:1px solid var(--ink)}
+.mast h1{font-size:13.4vw;font-weight:700;letter-spacing:-.065em;line-height:.86;white-space:nowrap;padding-bottom:30px}
+.hero{display:grid;grid-template-columns:1fr 2fr 1fr;border-bottom:1px solid var(--ink)}
+.hero>div{border-right:1px solid var(--ink);padding:28px 24px}.hero>div:last-child{border:0}
+.lede{display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.lede p{font-size:28px;line-height:1.18;letter-spacing:-.025em;font-weight:500}
+.btn{display:flex;justify-content:space-between;background:var(--ink);color:var(--bg);padding:18px 20px;font-weight:600}
+.btn:hover{background:var(--red)}
+.hero .art{background:var(--red);display:flex;justify-content:center;align-items:center;padding:56px}
+.art img{width:min(100%,520px);filter:drop-shadow(0 30px 30px rgba(50,0,0,.35))}
+.spec{display:flex;flex-direction:column;justify-content:flex-end}
+.spec dl{display:grid;grid-template-columns:90px 1fr}.spec dt,.spec dd{border-top:1px solid var(--ink);padding:10px 0}.spec dt{color:var(--mute)}.spec dd{font-weight:600}
+.spec h2{font-size:42px;letter-spacing:-.04em;margin-bottom:14px}
+.bar{display:flex;justify-content:space-between;padding:56px 24px 20px;border-bottom:1px solid var(--ink);align-items:end}
+.bar h2{font-size:clamp(34px,4.4vw,64px);letter-spacing:-.045em;line-height:1}
+.grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.c{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:18px 24px 24px;display:flex;flex-direction:column;transition:background .25s}
+.c:nth-child(4n){border-right:0}.c:hover{background:#fff}
+.top{display:flex;justify-content:space-between;color:var(--mute);font-size:12px}.top i{width:10px;height:10px;border-radius:50%;background:var(--sun)}
+.f{aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;padding:24px 20px}
+.f{position:relative}.f img{position:absolute;inset:0;margin:auto;max-height:calc(100% - 48px);max-width:calc(100% - 40px);box-shadow:0 18px 24px -14px rgba(0,0,0,.5)}.f img.rd{box-shadow:none;filter:drop-shadow(0 14px 14px rgba(0,0,0,.25))}
+.c h3{font-size:20px;letter-spacing:-.02em;font-weight:600}.c p{color:var(--mute);font-size:13px}.c b{margin-top:10px}
+.dept a{display:grid;grid-template-columns:1fr 2fr 1fr;border-bottom:1px solid var(--ink);padding:20px 24px;align-items:center}
+.dept a:hover{background:var(--sun)}
+.dept strong{font-size:clamp(28px,3.4vw,48px);letter-spacing:-.04em;font-weight:600}.dept span:last-child{text-align:right;font-size:26px}
+footer{background:var(--ink);color:var(--bg);padding:60px 24px 120px;font-size:22px;font-weight:500}
+@media(max-width:860px){header{grid-template-columns:1fr auto}header nav{display:none}header>*:nth-child(3){display:none}.hero{grid-template-columns:1fr}.hero>div{border-right:0;border-bottom:1px solid var(--ink)}.hero .art{padding:30px}.grid{grid-template-columns:1fr 1fr}.c{padding:14px}.c:nth-child(2n){border-right:0}.bar{padding:40px 16px 16px}.dept a{grid-template-columns:1fr auto}.dept a span:first-child{display:none}}
+</style></head><body><header><span>Vintage · Modern</span><nav><a>Rugs</a><a>Furniture</a><a>Lighting</a><a>Search</a></nav><a>Cart (0)</a></header>
+<div class="mast"><h1>Campbell’s Loft</h1></div>
+<div class="hero"><div class="lede"><p>Original mid-century rugs and furniture. Every piece one of a kind.</p><a class="btn"><span>Shop the catalogue</span><span>→</span></a></div>
+<div class="art"><img src="img/flower.png" alt="Daisy round rug"></div>
+<div class="spec"><h2>Daisy</h2><dl><dt>Type</dt><dd>Danish shag</dd><dt>Size</dt><dd>75 in round</dd><dt>Era</dt><dd>1970s</dd><dt>Price</dt><dd>$5,670</dd></dl></div></div>
+<div class="bar"><h2>The rug index</h2><a style="font-weight:600">View all →</a></div><div class="grid">
+<a class="c" href="#"><div class="top"><span>No. 01</span><i></i></div><div class="f"><img class="" src="img/moons.jpg" alt="Two Moons rug"></div><h3>Two Moons</h3><p>1960s Op Art rya · 59 × 32 in</p><b>$1,148</b></a><a class="c" href="#"><div class="top"><span>No. 02</span><i></i></div><div class="f"><img class="" src="img/chevron.jpg" alt="Crossroads rug"></div><h3>Crossroads</h3><p>Pop Art shag · 52 × 26½ in</p><b>$1,013</b></a><a class="c" href="#"><div class="top"><span>No. 03</span><i></i></div><div class="f"><img class="" src="img/leaf.jpg" alt="Reed rug"></div><h3>Reed</h3><p>1970s rya · 38 × 25½ in</p><b>$1,148</b></a><a class="c" href="#"><div class="top"><span>No. 04</span><i></i></div><div class="f"><img class="rd" src="img/prism.png" alt="Prism rug"></div><h3>Prism</h3><p>Op Art · 66 in round</p><b>$3,308</b></a><a class="c" href="#"><div class="top"><span>No. 05</span><i></i></div><div class="f"><img class="" src="img/maze.jpg" alt="Switchback rug"></div><h3>Switchback</h3><p>Shag · 54 × 27½ in</p><b>$506</b></a><a class="c" href="#"><div class="top"><span>No. 06</span><i></i></div><div class="f"><img class="" src="img/butterfly.jpg" alt="Monarch rug"></div><h3>Monarch</h3><p>Wall rya · 35½ × 15 in</p><b>$236</b></a><a class="c" href="#"><div class="top"><span>No. 07</span><i></i></div><div class="f"><img class="" src="img/girl.jpg" alt="Bouquet rug"></div><h3>Bouquet</h3><p>Pop Art rya · 36 × 22 in</p><b>$1,148</b></a><a class="c" href="#"><div class="top"><span>No. 08</span><i></i></div><div class="f"><img class="" src="img/owl.jpg" alt="Night Owl rug"></div><h3>Night Owl</h3><p>Wall rya</p><b>$236</b></a></div>
+<div class="bar"><h2>The lamp index</h2><a style="font-weight:600">View all →</a></div><div class="grid"><a class="c" href="#"><div class="top"><span>No. 01</span><i></i></div><div class="f"><img src="img/real/l-mushroom-yellow.jpg" alt="Mushroom Lamp"></div><h3>Mushroom Lamp</h3><p>Yellow acrylic dome</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 02</span><i></i></div><div class="f"><img src="img/real/l-balloon-yellow.jpg" alt="Balloon Lamp"></div><h3>Balloon Lamp</h3><p>Yellow wall light</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 03</span><i></i></div><div class="f"><img src="img/real/l-egg-red.jpg" alt="Egg Lamp"></div><h3>Egg Lamp</h3><p>Red and white</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 04</span><i></i></div><div class="f"><img src="img/real/l-bulb.jpg" alt="Giant Bulb Lamp"></div><h3>Giant Bulb Lamp</h3><p>Bulb-shaped, red socket</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 05</span><i></i></div><div class="f"><img src="img/real/l-toucan.jpg" alt="Toucan Lamp"></div><h3>Toucan Lamp</h3><p>Desk lamp, beak shade</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 06</span><i></i></div><div class="f"><img src="img/real/l-hands.jpg" alt="Hands Lamp"></div><h3>Hands Lamp</h3><p>Orange hands, glass globe</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 07</span><i></i></div><div class="f"><img src="img/real/l-globe.jpg" alt="Globe Panel Lamp"></div><h3>Globe Panel Lamp</h3><p>White sphere, black wings</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 08</span><i></i></div><div class="f"><img src="img/real/l-vlamp.jpg" alt="V Lamp"></div><h3>V Lamp</h3><p>Orange acrylic, white globe</p><b>Price on request</b></a></div>
+<div class="bar"><h2>The dress rack</h2><a style="font-weight:600">View all →</a></div><div class="grid"><a class="c" href="#"><div class="top"><span>No. 01</span><i></i></div><div class="f"><img src="img/real/d-watermelon.jpg" alt="Watermelon Dress"></div><h3>Watermelon Dress</h3><p>Hand-painted, signed</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 02</span><i></i></div><div class="f"><img src="img/real/d-mondrian.jpg" alt="Mod Check Maxi"></div><h3>Mod Check Maxi</h3><p>Red, white and blue</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 03</span><i></i></div><div class="f"><img src="img/real/d-leopard.jpg" alt="Leopard Sundress"></div><h3>Leopard Sundress</h3><p>Alfred Shaheen</p><b>Price on request</b></a><a class="c" href="#"><div class="top"><span>No. 04</span><i></i></div><div class="f"><img src="img/real/d-sailor.jpg" alt="Sailor Dress"></div><h3>Sailor Dress</h3><p>Navy, red and white</p><b>Price on request</b></a></div>
+<div class="bar"><h2>Departments</h2></div><div class="dept"><a><span>A</span><strong>Rugs</strong><span>→</span></a><a><span>B</span><strong>Furniture</strong><span>→</span></a><a><span>C</span><strong>Lighting</strong><span>→</span></a><a><span>D</span><strong>Vintage Dresses</strong><span>→</span></a></div>
+<footer>Campbell’s Loft<br>Vintage &amp; mid-century modern.</footer><nav class="switch"><a href="a-gallery.html" class="">1 · Gallery</a><a href="b-walnut.html" class="">2 · Walnut</a><a href="d-living.html" class="">4 · Living Room</a><a href="e-catalogue.html" class="on">5 · Catalogue</a><a href="f-evening.html" class="">6 · Evening</a></nav>
+<script>if(location.hash=='#shot')document.body.classList.add('shot')</script></body></html>
