@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Campbell's Loft · Factory</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62.5..125,400..900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+body{-webkit-font-smoothing:antialiased}
+.switch{position:fixed;z-index:99;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:4px;background:rgba(15,13,11,.88);padding:6px;border-radius:99px;font:500 13px system-ui;white-space:nowrap;box-shadow:0 8px 30px rgba(0,0,0,.3)}
+.switch a{color:#fff;padding:8px 12px;border-radius:99px}@media(max-width:860px){.switch{max-width:95vw;overflow-x:auto}}.switch a.on{background:#fff;color:#111}
+.shot .switch{display:none}
+
+.rc .mat img{position:absolute;inset:0;margin:auto;max-width:76%;max-height:76%;width:auto;height:auto}
+:root{--foil:#c9cbcf;--red:#d7262e;--ink:#111;--white:#fbfbf9;--mute:#5d5f64;--line:#1a1a1a}
+body{background:var(--white);color:var(--ink);font:400 15px/1.6 "Archivo",system-ui,sans-serif}
+.cond{font-family:"Archivo",sans-serif;font-stretch:62.5%;font-variation-settings:"wdth" 62.5}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px max(16px,3vw);border-bottom:2px solid var(--ink);background:var(--white)}
+.top nav{display:flex;gap:22px;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.08em}.top nav:last-child{justify-self:end}
+.logo{font-weight:900;font-size:30px;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.logo i{font-style:normal;color:var(--red)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:url(img/print/foil.jpg) center/cover;border-bottom:2px solid var(--ink)}
+.hero .grid9{padding:40px;border-right:2px solid var(--ink)}
+.hero .grid9 img{width:100%;box-shadow:0 30px 50px -24px rgba(0,0,0,.6)}
+.hero .copy{padding:48px max(16px,3vw);display:flex;flex-direction:column;justify-content:center}
+.kicker{font:600 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.14em}
+.hero h1{font-weight:900;text-transform:uppercase;font-size:clamp(70px,10vw,168px);line-height:.84;margin:18px 0 26px;letter-spacing:-.01em}
+.hero h1 span{color:var(--red);display:block}
+.hero p{max-width:400px;font-size:17px}
+.btn{display:inline-block;margin-top:28px;background:var(--red);color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:.1em;padding:18px 30px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.btn:hover{background:var(--ink)}
+.strip img{width:100%;display:block;border-bottom:2px solid var(--ink)}
+section.s{padding:90px max(16px,3vw) 0}
+.bar{display:flex;justify-content:space-between;align-items:end;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:40px}
+.bar h2{font-weight:900;text-transform:uppercase;font-size:clamp(40px,5vw,76px);line-height:.9}
+.bar h2 span{color:var(--red)}
+.bar a{font:600 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.12em}
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:56px 28px}
+.rc{display:block}
+.rc .mat{aspect-ratio:1;position:relative;background:linear-gradient(160deg,#f1f1ee,#e2e3e1)}
+.rc .mat img{max-height:100%;box-shadow:0 18px 26px -14px rgba(0,0,0,.55)}.rc .mat img.rd{box-shadow:none;filter:drop-shadow(0 14px 14px rgba(0,0,0,.35))}
+.rc .lab{border-left:4px solid var(--red);padding:2px 0 0 12px;margin-top:16px;font:500 12px/1.55 "IBM Plex Mono",monospace}
+.rc h3{font:800 18px/1.2 "Archivo",sans-serif;text-transform:uppercase}.rc p{color:var(--mute)}
+.rc .tag{display:block;font:600 13px "IBM Plex Mono",monospace;margin:6px 0 0 16px}
+.night{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);background:var(--ink);color:var(--white);margin-top:90px}
+.night img{width:100%;height:100%;object-fit:cover}
+.night div{padding:48px;align-self:center}.night h2{font-weight:900;text-transform:uppercase;font-size:clamp(40px,4.6vw,70px);line-height:.9}
+.night h2 span{color:var(--red)}.night p{margin-top:16px;color:#c9c9c9;max-width:40ch}
+.lamps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--ink);border:2px solid var(--ink)}
+.pc{background:var(--white);display:block}.pc .ph{aspect-ratio:1;overflow:hidden;background:#111}.pc .ph img{width:100%;height:100%;object-fit:cover;filter:saturate(1.08)}
+.pc .lab{padding:14px 16px 18px}.pc h3{font-weight:800;text-transform:uppercase;font-size:15px}.pc p{font:500 12px "IBM Plex Mono",monospace;color:var(--mute)}
+footer{margin-top:100px;background:url(img/print/foil.jpg) center/cover;border-top:2px solid var(--ink);padding:60px max(16px,3vw) 120px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}
+footer .logo{font-size:clamp(48px,7vw,110px)}footer p{font:600 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.14em}
+@media(max-width:860px){.top{grid-template-columns:1fr}.top nav{display:none}.hero,.night{grid-template-columns:1fr}.hero .grid9{border-right:0;border-bottom:2px solid var(--ink);padding:20px}
+.wall,.lamps{grid-template-columns:repeat(2,minmax(0,1fr))}.night div{padding:32px 20px}}
+</style></head><body><header class="top cond"><nav><a href="#">Rugs</a><a href="#">Furniture</a><a href="#">Lighting</a></nav>
+<a class="logo" href="#">Campbell’s <i>Loft</i></a><nav><a href="#">Search</a><a href="#">Cart (0)</a></nav></header>
+<section class="hero"><div class="grid9"><img src="img/print/pod-factory.jpg" alt="Nine screenprints of the egg pod chair in silver, red and black"></div>
+<div class="copy"><span class="kicker">Vintage · Pop · Mid-century</span><h1 class="cond">Vintage<span>Pop</span>Modern</h1>
+<p>Rugs, furniture, lighting and dresses from the 1960s and ’70s. All original, all one of a kind.</p><div><a class="btn cond" href="#">Shop the collection</a></div></div></section>
+<div class="strip"><img src="img/print/lips-factory.jpg" alt="The Lips Sofa printed four times in silver, red and black"></div>
+<section class="s"><div class="bar"><h2 class="cond">The rug <span>room</span></h2><a href="#">View all rugs →</a></div><div class="wall">
+<a class="rc" href="#"><div class="mat"><img class="" src="img/crossed.jpg" alt="Crosswise rug" loading="lazy"></div><div class="lab"><h3>Crosswise</h3><p>Abstract rya · 70 × 48 in</p></div><span class="tag">$3,780</span></a><a class="rc" href="#"><div class="mat"><img class="" src="img/chevron.jpg" alt="Crossroads rug" loading="lazy"></div><div class="lab"><h3>Crossroads</h3><p>Pop Art shag · 52 × 26½ in</p></div><span class="tag">$1,013</span></a><a class="rc" href="#"><div class="mat"><img class="" src="img/moons.jpg" alt="Two Moons rug" loading="lazy"></div><div class="lab"><h3>Two Moons</h3><p>1960s Op Art rya · 59 × 32 in</p></div><span class="tag">$1,148</span></a><a class="rc" href="#"><div class="mat"><img class="" src="img/eclipse.jpg" alt="Eclipse rug" loading="lazy"></div><div class="lab"><h3>Eclipse</h3><p>Op Art · 69 × 64 in</p></div><span class="tag">$5,670</span></a><a class="rc" href="#"><div class="mat"><img class="rd" src="img/prism.png" alt="Prism rug" loading="lazy"></div><div class="lab"><h3>Prism</h3><p>Op Art · 66 in round</p></div><span class="tag">$3,308</span></a><a class="rc" href="#"><div class="mat"><img class="" src="img/maze.jpg" alt="Switchback rug" loading="lazy"></div><div class="lab"><h3>Switchback</h3><p>Shag · 54 × 27½ in</p></div><span class="tag">$506</span></a><a class="rc" href="#"><div class="mat"><img class="" src="img/lagoon.jpg" alt="Lagoon rug" loading="lazy"></div><div class="lab"><h3>Lagoon</h3><p>Rya · 70 × 47 in</p></div><span class="tag">$4,590</span></a><a class="rc" href="#"><div class="mat"><img class="" src="img/river.jpg" alt="Riverbed rug" loading="lazy"></div><div class="lab"><h3>Riverbed</h3><p>Rya · 70½ × 47½ in</p></div><span class="tag">$2,633</span></a></div></section>
+<section class="night"><img src="img/room2-night.jpg" alt="Evening room with the Lips Sofa, the Glove Chair and the Corona rug"><div>
+<span class="kicker">After hours</span><h2 class="cond">Lips, glove<span>&amp; Corona</span></h2><p>The Lips Sofa, the Glove Chair and the Corona rug ($8,505), all from the loft. The room is rendered.</p><a class="btn cond" href="#">Shop furniture</a></div></section>
+<section class="s"><div class="bar"><h2 class="cond">Space age <span>light</span></h2><a href="#">All lighting →</a></div><div class="lamps">
+<a class="pc" href="#"><div class="ph"><img src="img/real/l-mushroom-red-pair.jpg" alt="Mushroom Lamps: Red pair, tulip bases" loading="lazy"></div><div class="lab"><h3>Mushroom Lamps</h3><p>Red pair, tulip bases</p></div></a><a class="pc" href="#"><div class="ph"><img src="img/real/l-bulb.jpg" alt="Giant Bulb Lamp: Bulb-shaped, red socket" loading="lazy"></div><div class="lab"><h3>Giant Bulb Lamp</h3><p>Bulb-shaped, red socket</p></div></a><a class="pc" href="#"><div class="ph"><img src="img/real/l-globe.jpg" alt="Globe Panel Lamp: White sphere, black wings" loading="lazy"></div><div class="lab"><h3>Globe Panel Lamp</h3><p>White sphere, black wings</p></div></a><a class="pc" href="#"><div class="ph"><img src="img/real/l-balloon-red.jpg" alt="Balloon Lamp: Red, coiled cord" loading="lazy"></div><div class="lab"><h3>Balloon Lamp</h3><p>Red, coiled cord</p></div></a></div></section>
+<footer><div><div class="logo cond">Campbell’s <i style="font-style:normal;color:var(--red)">Loft</i></div></div><p>Vintage rugs · furniture · lighting · dresses</p></footer><nav class="switch"><a href="a-gallery.html" class="">1 · Gallery</a><a href="b-walnut.html" class="">2 · Walnut</a><a href="d-living.html" class="">4 · Living Room</a><a href="e-catalogue.html" class="">5 · Catalogue</a><a href="f-evening.html" class="">6 · Evening</a><a href="g-superstar.html" class="">7 · Superstar</a><a href="h-factory.html" class="on">8 · Factory</a><a href="i-opart.html" class="">9 · Op Art</a></nav>
+<script>if(location.hash=='#shot')document.body.classList.add('shot')</script></body></html>
